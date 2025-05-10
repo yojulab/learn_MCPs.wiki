@@ -12,3 +12,5 @@ Welcome to the learn_MCPs wiki!
 - 활용해서 stdio 기반으로 서버 노출
 - modelcontextprotocol은 최신 버전으로 설치
 ```
+
+- [sequentialthinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) : dynamic and reflective problem-solving through a structured thinking process.
