@@ -1,6 +1,6 @@
 - [context7](https://github.com/upstash/context7)-[refer youtube](https://youtu.be/TrXBzzsUUY4?si=aDfueGpjPpVkgYRv) : up-to-date, version-specific documentation and code examples straight from the source and places them directly into your prompt.
 ```
-Arkanoid 게임을 pygame 으로 만들거야.
+Arkanoid 게임을 pygame 으로 구현.
 필요한 기능을 너가 알아서 추가하고, 코드 작성.
 context7 사용
 ```
