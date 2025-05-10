@@ -1,1 +1,0 @@
-- [context7](https://github.com/upstash/context7): up-to-date, version-specific documentation and code examples straight from the source and places them directly into your prompt.
