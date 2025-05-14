@@ -19,3 +19,5 @@ context7 사용
 
 - [MCP 무제한 데이터 크롤링 ｜n8n·Claude 워크플로 완전 공개 - youtube](https://youtu.be/8nPcvjSILKo?si=lPXwwMyCG8Rf-wWL)
 
+- [【오픈소스 로컬 LLM 활용] OpenWebUI와 MCP 통합 가이드 (실습파일 제공) - youtube](https://youtu.be/C_VOGWjTyTs?si=-NCzYRF4hOC7P0ee)
+
