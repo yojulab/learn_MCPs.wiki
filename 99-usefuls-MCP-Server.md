@@ -16,3 +16,6 @@ context7 사용
 ```
 
 - [elevenlabs-mcp](https://elevenlabs.io/) : Pioneering research in Text to Speech, AI Voice Generator, and more
+
+- [MCP 무제한 데이터 크롤링 ｜n8n·Claude 워크플로 완전 공개 - youtube](https://youtu.be/8nPcvjSILKo?si=lPXwwMyCG8Rf-wWL)
+
