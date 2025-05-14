@@ -21,3 +21,4 @@ context7 사용
 
 - [【오픈소스 로컬 LLM 활용] OpenWebUI와 MCP 통합 가이드 (실습파일 제공) - youtube](https://youtu.be/C_VOGWjTyTs?si=-NCzYRF4hOC7P0ee)
 
+- [프로젝트 구현 계획 PM 역할 Taskmaster AI MCP Server - youtube](https://youtu.be/ktr-4JjDsU0?si=cKusDyqOI27tG-Sh)
