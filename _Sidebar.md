@@ -7,6 +7,7 @@
 - [modelcontextprotocol/ servers](https://github.com/modelcontextprotocol/servers)
 - [microsoft/ playwright-mcp](https://github.com/microsoft/playwright-mcp)
 - [upstash/context7](https://github.com/upstash/context7)
+- [mendableai/firecrawl-mcp-server](https://github.com/mendableai/firecrawl-mcp-server)
 
 ## usefuls MCP with API Key
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master)
