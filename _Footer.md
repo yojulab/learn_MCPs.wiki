@@ -1,1 +1,1 @@
-- (논문-LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?)[https://arxiv.org/pdf/2508.01780]
+- [논문-LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?](https://arxiv.org/pdf/2508.01780)
